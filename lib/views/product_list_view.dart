@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_application_1/lib/components/banner_header.dart';
-import 'package:flutter_application_1/lib/services/api_config.dart';
+import 'package:flutter_application_1/components/banner_header.dart';
+import 'package:flutter_application_1/services/api_config.dart';
 
 import '../components/app_search_field.dart';
 import '../components/cart_button.dart';
